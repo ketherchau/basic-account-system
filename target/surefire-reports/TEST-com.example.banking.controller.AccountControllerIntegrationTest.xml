@@ -1,0 +1,2447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.banking.controller.AccountControllerIntegrationTest" time="12.608" tests="36" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="19"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/0xplayerone/Dev/Tests/first_circle/target/test-classes:/Users/0xplayerone/Dev/Tests/first_circle/target/classes:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.3.0/spring-boot-starter-web-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter/3.3.0/spring-boot-starter-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot/3.3.0/spring-boot-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.3.0/spring-boot-autoconfigure-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.3.0/spring-boot-starter-logging-3.3.0.jar:/Users/0xplayerone/.m2/repository/ch/qos/logback/logback-classic/1.5.6/logback-classic-1.5.6.jar:/Users/0xplayerone/.m2/repository/ch/qos/logback/logback-core/1.5.6/logback-core-1.5.6.jar:/Users/0xplayerone/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.23.1/log4j-to-slf4j-2.23.1.jar:/Users/0xplayerone/.m2/repository/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1.jar:/Users/0xplayerone/.m2/repository/org/slf4j/jul-to-slf4j/2.0.13/jul-to-slf4j-2.0.13.jar:/Users/0xplayerone/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/0xplayerone/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.3.0/spring-boot-starter-json-3.3.0.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.17.1/jackson-datatype-jdk8-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.17.1/jackson-datatype-jsr310-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.17.1/jackson-module-parameter-names-2.17.1.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.3.0/spring-boot-starter-tomcat-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.24/tomcat-embed-core-10.1.24.jar:/Users/0xplayerone/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.24/tomcat-embed-websocket-10.1.24.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-web/6.1.8/spring-web-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-beans/6.1.8/spring-beans-6.1.8.jar:/Users/0xplayerone/.m2/repository/io/micrometer/micrometer-observation/1.13.0/micrometer-observation-1.13.0.jar:/Users/0xplayerone/.m2/repository/io/micrometer/micrometer-commons/1.13.0/micrometer-commons-1.13.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-webmvc/6.1.8/spring-webmvc-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-context/6.1.8/spring-context-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-expression/6.1.8/spring-expression-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.3.0/spring-boot-starter-data-jpa-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-aop/3.3.0/spring-boot-starter-aop-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/aspectj/aspectjweaver/1.9.22/aspectjweaver-1.9.22.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.3.0/spring-boot-starter-jdbc-3.3.0.jar:/Users/0xplayerone/.m2/repository/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-jdbc/6.1.8/spring-jdbc-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/hibernate/orm/hibernate-core/6.5.2.Final/hibernate-core-6.5.2.Final.jar:/Users/0xplayerone/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/Users/0xplayerone/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/Users/0xplayerone/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/Users/0xplayerone/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar:/Users/0xplayerone/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/classmate/1.7.0/classmate-1.7.0.jar:/Users/0xplayerone/.m2/repository/net/bytebuddy/byte-buddy/1.14.16/byte-buddy-1.14.16.jar:/Users/0xplayerone/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar:/Users/0xplayerone/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar:/Users/0xplayerone/.m2/repository/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar:/Users/0xplayerone/.m2/repository/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar:/Users/0xplayerone/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/Users/0xplayerone/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/Users/0xplayerone/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/data/spring-data-jpa/3.3.0/spring-data-jpa-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/data/spring-data-commons/3.3.0/spring-data-commons-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-orm/6.1.8/spring-orm-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-tx/6.1.8/spring-tx-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-aspects/6.1.8/spring-aspects-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-security/3.3.0/spring-boot-starter-security-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-aop/6.1.8/spring-aop-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-config/6.3.0/spring-security-config-6.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-core/6.3.0/spring-security-core-6.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-crypto/6.3.0/spring-security-crypto-6.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-web/6.3.0/spring-security-web-6.3.0.jar:/Users/0xplayerone/.m2/repository/at/favre/lib/bcrypt/0.10.2/bcrypt-0.10.2.jar:/Users/0xplayerone/.m2/repository/at/favre/lib/bytes/1.5.0/bytes-1.5.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.3.0/spring-boot-starter-validation-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.24/tomcat-embed-el-10.1.24.jar:/Users/0xplayerone/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.1.Final/hibernate-validator-8.0.1.Final.jar:/Users/0xplayerone/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/Users/0xplayerone/.m2/repository/org/postgresql/postgresql/42.7.3/postgresql-42.7.3.jar:/Users/0xplayerone/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/Users/0xplayerone/.m2/repository/org/flywaydb/flyway-core/10.10.0/flyway-core-10.10.0.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.17.1/jackson-dataformat-toml-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.17.1/jackson-core-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/0xplayerone/.m2/repository/org/flywaydb/flyway-database-postgresql/10.7.1/flyway-database-postgresql-10.7.1.jar:/Users/0xplayerone/.m2/repository/io/jsonwebtoken/jjwt-api/0.11.5/jjwt-api-0.11.5.jar:/Users/0xplayerone/.m2/repository/io/jsonwebtoken/jjwt-impl/0.11.5/jjwt-impl-0.11.5.jar:/Users/0xplayerone/.m2/repository/io/jsonwebtoken/jjwt-jackson/0.11.5/jjwt-jackson-0.11.5.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.17.1/jackson-databind-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.17.1/jackson-module-kotlin-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.17.1/jackson-annotations-2.17.1.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-reflect/1.9.24/kotlin-reflect-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.24/kotlin-stdlib-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.24/kotlin-stdlib-jdk8-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.24/kotlin-stdlib-jdk7-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.3.0/spring-boot-starter-test-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-test/3.3.0/spring-boot-test-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.3.0/spring-boot-test-autoconfigure-3.3.0.jar:/Users/0xplayerone/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/0xplayerone/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/Users/0xplayerone/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/Users/0xplayerone/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/Users/0xplayerone/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/Users/0xplayerone/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/Users/0xplayerone/.m2/repository/org/assertj/assertj-core/3.25.3/assertj-core-3.25.3.jar:/Users/0xplayerone/.m2/repository/org/awaitility/awaitility/4.2.1/awaitility-4.2.1.jar:/Users/0xplayerone/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/Users/0xplayerone/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.16/byte-buddy-agent-1.14.16.jar:/Users/0xplayerone/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/0xplayerone/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:/Users/0xplayerone/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/Users/0xplayerone/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-core/6.1.8/spring-core-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-jcl/6.1.8/spring-jcl-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-test/6.1.8/spring-test-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-test-junit5/1.9.24/kotlin-test-junit5-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-test/1.9.24/kotlin-test-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/0xplayerone/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/0xplayerone/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/0xplayerone/.m2/repository/com/h2database/h2/2.2.224/h2-2.2.224.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/junit-jupiter/1.19.8/junit-jupiter-1.19.8.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/testcontainers/1.19.8/testcontainers-1.19.8.jar:/Users/0xplayerone/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/0xplayerone/.m2/repository/org/hamcrest/hamcrest-core/2.2/hamcrest-core-2.2.jar:/Users/0xplayerone/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar:/Users/0xplayerone/.m2/repository/org/rnorth/duct-tape/duct-tape/1.0.8/duct-tape-1.0.8.jar:/Users/0xplayerone/.m2/repository/com/github/docker-java/docker-java-api/3.3.6/docker-java-api-3.3.6.jar:/Users/0xplayerone/.m2/repository/com/github/docker-java/docker-java-transport-zerodep/3.3.6/docker-java-transport-zerodep-3.3.6.jar:/Users/0xplayerone/.m2/repository/com/github/docker-java/docker-java-transport/3.3.6/docker-java-transport-3.3.6.jar:/Users/0xplayerone/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/postgresql/1.19.8/postgresql-1.19.8.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/jdbc/1.19.8/jdbc-1.19.8.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/database-commons/1.19.8/database-commons-1.19.8.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Hong_Kong"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="19"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="GB"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-19.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/0xplayerone/Dev/Tests/first_circle/target/surefire/surefirebooter-20251028005748886_3.jar /Users/0xplayerone/Dev/Tests/first_circle/target/surefire 2025-10-28T00-57-48_762-jvmRun1 surefire-20251028005748886_1tmp surefire_0-20251028005748886_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/0xplayerone/Dev/Tests/first_circle/target/test-classes:/Users/0xplayerone/Dev/Tests/first_circle/target/classes:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.3.0/spring-boot-starter-web-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter/3.3.0/spring-boot-starter-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot/3.3.0/spring-boot-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.3.0/spring-boot-autoconfigure-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.3.0/spring-boot-starter-logging-3.3.0.jar:/Users/0xplayerone/.m2/repository/ch/qos/logback/logback-classic/1.5.6/logback-classic-1.5.6.jar:/Users/0xplayerone/.m2/repository/ch/qos/logback/logback-core/1.5.6/logback-core-1.5.6.jar:/Users/0xplayerone/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.23.1/log4j-to-slf4j-2.23.1.jar:/Users/0xplayerone/.m2/repository/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1.jar:/Users/0xplayerone/.m2/repository/org/slf4j/jul-to-slf4j/2.0.13/jul-to-slf4j-2.0.13.jar:/Users/0xplayerone/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/0xplayerone/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.3.0/spring-boot-starter-json-3.3.0.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.17.1/jackson-datatype-jdk8-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.17.1/jackson-datatype-jsr310-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.17.1/jackson-module-parameter-names-2.17.1.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.3.0/spring-boot-starter-tomcat-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.24/tomcat-embed-core-10.1.24.jar:/Users/0xplayerone/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.24/tomcat-embed-websocket-10.1.24.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-web/6.1.8/spring-web-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-beans/6.1.8/spring-beans-6.1.8.jar:/Users/0xplayerone/.m2/repository/io/micrometer/micrometer-observation/1.13.0/micrometer-observation-1.13.0.jar:/Users/0xplayerone/.m2/repository/io/micrometer/micrometer-commons/1.13.0/micrometer-commons-1.13.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-webmvc/6.1.8/spring-webmvc-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-context/6.1.8/spring-context-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-expression/6.1.8/spring-expression-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.3.0/spring-boot-starter-data-jpa-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-aop/3.3.0/spring-boot-starter-aop-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/aspectj/aspectjweaver/1.9.22/aspectjweaver-1.9.22.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.3.0/spring-boot-starter-jdbc-3.3.0.jar:/Users/0xplayerone/.m2/repository/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-jdbc/6.1.8/spring-jdbc-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/hibernate/orm/hibernate-core/6.5.2.Final/hibernate-core-6.5.2.Final.jar:/Users/0xplayerone/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/Users/0xplayerone/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/Users/0xplayerone/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/Users/0xplayerone/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar:/Users/0xplayerone/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/classmate/1.7.0/classmate-1.7.0.jar:/Users/0xplayerone/.m2/repository/net/bytebuddy/byte-buddy/1.14.16/byte-buddy-1.14.16.jar:/Users/0xplayerone/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar:/Users/0xplayerone/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar:/Users/0xplayerone/.m2/repository/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar:/Users/0xplayerone/.m2/repository/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar:/Users/0xplayerone/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/Users/0xplayerone/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/Users/0xplayerone/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/data/spring-data-jpa/3.3.0/spring-data-jpa-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/data/spring-data-commons/3.3.0/spring-data-commons-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-orm/6.1.8/spring-orm-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-tx/6.1.8/spring-tx-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-aspects/6.1.8/spring-aspects-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-security/3.3.0/spring-boot-starter-security-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-aop/6.1.8/spring-aop-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-config/6.3.0/spring-security-config-6.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-core/6.3.0/spring-security-core-6.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-crypto/6.3.0/spring-security-crypto-6.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/security/spring-security-web/6.3.0/spring-security-web-6.3.0.jar:/Users/0xplayerone/.m2/repository/at/favre/lib/bcrypt/0.10.2/bcrypt-0.10.2.jar:/Users/0xplayerone/.m2/repository/at/favre/lib/bytes/1.5.0/bytes-1.5.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.3.0/spring-boot-starter-validation-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.24/tomcat-embed-el-10.1.24.jar:/Users/0xplayerone/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.1.Final/hibernate-validator-8.0.1.Final.jar:/Users/0xplayerone/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/Users/0xplayerone/.m2/repository/org/postgresql/postgresql/42.7.3/postgresql-42.7.3.jar:/Users/0xplayerone/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/Users/0xplayerone/.m2/repository/org/flywaydb/flyway-core/10.10.0/flyway-core-10.10.0.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.17.1/jackson-dataformat-toml-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.17.1/jackson-core-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/0xplayerone/.m2/repository/org/flywaydb/flyway-database-postgresql/10.7.1/flyway-database-postgresql-10.7.1.jar:/Users/0xplayerone/.m2/repository/io/jsonwebtoken/jjwt-api/0.11.5/jjwt-api-0.11.5.jar:/Users/0xplayerone/.m2/repository/io/jsonwebtoken/jjwt-impl/0.11.5/jjwt-impl-0.11.5.jar:/Users/0xplayerone/.m2/repository/io/jsonwebtoken/jjwt-jackson/0.11.5/jjwt-jackson-0.11.5.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.17.1/jackson-databind-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.17.1/jackson-module-kotlin-2.17.1.jar:/Users/0xplayerone/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.17.1/jackson-annotations-2.17.1.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-reflect/1.9.24/kotlin-reflect-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/1.9.24/kotlin-stdlib-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.24/kotlin-stdlib-jdk8-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.24/kotlin-stdlib-jdk7-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.3.0/spring-boot-starter-test-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-test/3.3.0/spring-boot-test-3.3.0.jar:/Users/0xplayerone/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.3.0/spring-boot-test-autoconfigure-3.3.0.jar:/Users/0xplayerone/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/0xplayerone/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/Users/0xplayerone/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/Users/0xplayerone/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/Users/0xplayerone/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/Users/0xplayerone/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/Users/0xplayerone/.m2/repository/org/assertj/assertj-core/3.25.3/assertj-core-3.25.3.jar:/Users/0xplayerone/.m2/repository/org/awaitility/awaitility/4.2.1/awaitility-4.2.1.jar:/Users/0xplayerone/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/Users/0xplayerone/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.16/byte-buddy-agent-1.14.16.jar:/Users/0xplayerone/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/0xplayerone/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:/Users/0xplayerone/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/Users/0xplayerone/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-core/6.1.8/spring-core-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-jcl/6.1.8/spring-jcl-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/springframework/spring-test/6.1.8/spring-test-6.1.8.jar:/Users/0xplayerone/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-test-junit5/1.9.24/kotlin-test-junit5-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/jetbrains/kotlin/kotlin-test/1.9.24/kotlin-test-1.9.24.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/0xplayerone/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/0xplayerone/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/0xplayerone/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/0xplayerone/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/0xplayerone/.m2/repository/com/h2database/h2/2.2.224/h2-2.2.224.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/junit-jupiter/1.19.8/junit-jupiter-1.19.8.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/testcontainers/1.19.8/testcontainers-1.19.8.jar:/Users/0xplayerone/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/0xplayerone/.m2/repository/org/hamcrest/hamcrest-core/2.2/hamcrest-core-2.2.jar:/Users/0xplayerone/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar:/Users/0xplayerone/.m2/repository/org/rnorth/duct-tape/duct-tape/1.0.8/duct-tape-1.0.8.jar:/Users/0xplayerone/.m2/repository/com/github/docker-java/docker-java-api/3.3.6/docker-java-api-3.3.6.jar:/Users/0xplayerone/.m2/repository/com/github/docker-java/docker-java-transport-zerodep/3.3.6/docker-java-transport-zerodep-3.3.6.jar:/Users/0xplayerone/.m2/repository/com/github/docker-java/docker-java-transport/3.3.6/docker-java-transport-3.3.6.jar:/Users/0xplayerone/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/postgresql/1.19.8/postgresql-1.19.8.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/jdbc/1.19.8/jdbc-1.19.8.jar:/Users/0xplayerone/.m2/repository/org/testcontainers/database-commons/1.19.8/database-commons-1.19.8.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/0xplayerone"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2022-10-18"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-19.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/0xplayerone/Dev/Tests/first_circle"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/0xplayerone/Dev/Tests/first_circle/target/surefire/surefirebooter-20251028005748886_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="19.0.1+10-21"/>
+    <property name="user.name" value="0xplayerone"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.6.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/0xplayerone/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/72/q27l6lz51mg__d0dl00fl6sc0000gn/T/"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="19.0.1"/>
+    <property name="user.dir" value="/Users/0xplayerone/Dev/Tests/first_circle"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="94789"/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/0xplayerone/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="19.0.1+10-21"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="63.0"/>
+  </properties>
+  <testcase name="should retrieve account by account number" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.973">
+    <system-out><![CDATA[00:57:50.371 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.banking.controller.AccountControllerIntegrationTest]: AccountControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:57:50.592 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.banking.BankingSystemApplication for test class com.example.banking.controller.AccountControllerIntegrationTest
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.0)
+
+2025-10-28T00:57:51.123+08:00  INFO 94789 --- [           main] c.e.b.c.AccountControllerIntegrationTest : Starting AccountControllerIntegrationTest using Java 19.0.1 with PID 94789 (started by 0xplayerone in /Users/0xplayerone/Dev/Tests/first_circle)
+2025-10-28T00:57:51.124+08:00 DEBUG 94789 --- [           main] c.e.b.c.AccountControllerIntegrationTest : Running with Spring Boot v3.3.0, Spring v6.1.8
+2025-10-28T00:57:51.125+08:00  INFO 94789 --- [           main] c.e.b.c.AccountControllerIntegrationTest : The following 1 profile is active: "test"
+2025-10-28T00:57:51.172+08:00 DEBUG 94789 --- [           main] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@50cf5a23
+2025-10-28T00:57:52.722+08:00  INFO 94789 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-28T00:57:52.827+08:00  INFO 94789 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 99 ms. Found 2 JPA repository interfaces.
+2025-10-28T00:57:53.846+08:00  INFO 94789 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-28T00:57:53.918+08:00  INFO 94789 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-10-28T00:57:53.956+08:00  INFO 94789 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-28T00:57:54.259+08:00  INFO 94789 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-28T00:57:54.280+08:00  INFO 94789 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-28T00:57:54.507+08:00  INFO 94789 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-10-28T00:57:54.513+08:00  INFO 94789 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-28T00:57:54.551+08:00  WARN 94789 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-28T00:57:55.312+08:00  INFO 94789 --- [           main] o.h.m.i.EntityInstantiatorPojoStandard   : HHH000182: No default (no-argument) constructor for class: com.example.banking.domain.Account (class must be instantiated by Interceptor)
+2025-10-28T00:57:55.440+08:00  INFO 94789 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-28T00:57:55.451+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    drop table if exists accounts cascade 
+2025-10-28T00:57:55.458+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    drop table if exists users cascade 
+2025-10-28T00:57:55.463+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    create table accounts (
+        balance numeric(19,2) not null,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) not null,
+        user_id bigint not null,
+        version bigint not null,
+        account_number varchar(20) not null unique,
+        phone_number varchar(20),
+        account_holder_name varchar(100) not null,
+        email varchar(255) not null unique,
+        account_type enum ('BUSINESS','CHECKING','SAVINGS') not null,
+        status enum ('ACTIVE','CLOSED','FROZEN','INACTIVE') not null,
+        primary key (id)
+    )
+2025-10-28T00:57:55.476+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    create table users (
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) not null,
+        version bigint not null,
+        phone_number varchar(20),
+        first_name varchar(50) not null,
+        last_name varchar(50) not null,
+        username varchar(50) not null unique,
+        email varchar(255) not null unique,
+        password_hash varchar(255) not null,
+        role enum ('ADMIN','CUSTOMER','EMPLOYEE','MANAGER') not null,
+        status enum ('ACTIVE','INACTIVE','LOCKED','SUSPENDED') not null,
+        primary key (id)
+    )
+2025-10-28T00:57:55.479+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    create index idx_accounts_account_number 
+       on accounts (account_number)
+2025-10-28T00:57:55.481+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    create index idx_accounts_email 
+       on accounts (email)
+2025-10-28T00:57:55.483+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    create index idx_accounts_status 
+       on accounts (status)
+2025-10-28T00:57:55.484+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    create index idx_users_email 
+       on users (email)
+2025-10-28T00:57:55.484+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    create index idx_users_username 
+       on users (username)
+2025-10-28T00:57:55.485+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    alter table if exists accounts 
+       add constraint FKnjuop33mo69pd79ctplkck40n 
+       foreign key (user_id) 
+       references users
+2025-10-28T00:57:55.501+08:00  INFO 94789 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-28T00:57:56.269+08:00  INFO 94789 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-10-28T00:57:57.487+08:00  INFO 94789 --- [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-28T00:57:57.488+08:00  WARN 94789 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used for username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider.
+2025-10-28T00:57:57.645+08:00  WARN 94789 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-28T00:57:57.839+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 21 mappings in 'requestMappingHandlerMapping'
+2025-10-28T00:57:58.073+08:00 DEBUG 94789 --- [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-10-28T00:57:58.129+08:00  INFO 94789 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@453ca7f, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5d41b929, org.springframework.security.web.context.SecurityContextHolderFilter@623dc959, org.springframework.security.web.header.HeaderWriterFilter@71bb6009, org.springframework.web.filter.CorsFilter@6dd0e2f4, org.springframework.security.web.authentication.logout.LogoutFilter@9c88323, com.example.banking.service.JwtAuthenticationFilter@5824b485, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@469caf69, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3fe8d57a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@333813e7, org.springframework.security.web.session.SessionManagementFilter@3b0471a5, org.springframework.security.web.access.ExceptionTranslationFilter@6f67312d, org.springframework.security.web.access.intercept.AuthorizationFilter@3d0c88f4]
+2025-10-28T00:57:58.398+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-10-28T00:57:58.432+08:00 DEBUG 94789 --- [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-10-28T00:57:58.748+08:00 DEBUG 94789 --- [           main] c.e.b.service.JwtAuthenticationFilter    : Filter 'jwtAuthenticationFilter' configured for use
+2025-10-28T00:57:58.749+08:00  INFO 94789 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-10-28T00:57:58.749+08:00  INFO 94789 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-10-28T00:57:58.750+08:00  INFO 94789 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-10-28T00:57:58.789+08:00  INFO 94789 --- [           main] c.e.b.c.AccountControllerIntegrationTest : Started AccountControllerIntegrationTest in 8.075 seconds (process running for 9.77)
+2025-10-28T00:57:58.846+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0
+2025-10-28T00:57:59.248+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (created_at, email, first_name, last_name, password_hash, phone_number, role, status, updated_at, username, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2025-10-28T00:57:59.260+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (created_at, email, first_name, last_name, password_hash, phone_number, role, status, updated_at, username, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2025-10-28T00:57:59.263+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (created_at, email, first_name, last_name, password_hash, phone_number, role, status, updated_at, username, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2025-10-28T00:57:59.266+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (created_at, email, first_name, last_name, password_hash, phone_number, role, status, updated_at, username, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Default users created successfully!
+2025-10-28T00:57:59.327+08:00  INFO 94789 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-10-28T00:57:59.327+08:00  INFO 94789 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-10-28T00:57:59.328+08:00  INFO 94789 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-10-28T00:57:59.684+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AuthController#register(RegisterRequest)
+2025-10-28T00:57:59.859+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [RegisterRequest(username=testuser, email=test@example.com, password=Password123!, firstName=Alex, la (truncated)...]
+2025-10-28T00:58:00.041+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.username=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:00.050+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:00.141+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (created_at, email, first_name, last_name, password_hash, phone_number, role, status, updated_at, username, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2025-10-28T00:58:00.206+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:00.218+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [UserResponse(id=5, username=testuser, email=test@example.com, firstName=Alex, lastName=Mac, phoneNum (truncated)...]
+2025-10-28T00:58:00.250+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AuthController#login(LoginRequest)
+2025-10-28T00:58:00.256+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [LoginRequest(username=testuser, password=Password123!)]
+2025-10-28T00:58:00.360+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2025-10-28T00:58:00.475+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2025-10-28T00:58:00.492+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:00.494+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AuthResponse(token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlciIsImlhdCI6MTc2MTU4NDI4MCwiZXhwIjoxNzYx (truncated)...]
+2025-10-28T00:58:00.501+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AuthController#register(RegisterRequest)
+2025-10-28T00:58:00.502+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [RegisterRequest(username=testuser2, email=test2@example.com, password=Password123!, firstName=Jane,  (truncated)...]
+2025-10-28T00:58:00.507+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.username=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:00.510+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:00.592+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (created_at, email, first_name, last_name, password_hash, phone_number, role, status, updated_at, username, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2025-10-28T00:58:00.597+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:00.597+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [UserResponse(id=6, username=testuser2, email=test2@example.com, firstName=Jane, lastName=Will, phone (truncated)...]
+2025-10-28T00:58:00.599+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AuthController#login(LoginRequest)
+2025-10-28T00:58:00.601+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [LoginRequest(username=testuser2, password=Password123!)]
+2025-10-28T00:58:00.603+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2025-10-28T00:58:00.687+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+2025-10-28T00:58:00.689+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:00.690+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AuthResponse(token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlcjIiLCJpYXQiOjE3NjE1ODQyODAsImV4cCI6MTc2 (truncated)...]
+2025-10-28T00:58:01.396+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.419+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:01.508+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.517+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.524+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.540+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=1, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281519249745, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.539487, updatedAt=2025-10-28T00:58:01.539559, version=0)
+response: AccountResponse(id=1, accountNumber=ACC584281519249745, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.539487, updatedAt=2025-10-28T00:58:01.539559)
+2025-10-28T00:58:01.594+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.595+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=1, accountNumber=ACC584281519249745, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+2025-10-28T00:58:01.599+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#getAccount(String)
+2025-10-28T00:58:01.615+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:01.618+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.618+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=1, accountNumber=ACC584281519249745, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+]]></system-out>
+  </testcase>
+  <testcase name="should transfer successfully from active account to active account" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.061">
+    <system-out><![CDATA[2025-10-28T00:58:01.676+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.677+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:01.679+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.681+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.683+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.684+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=2, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281682121941, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.684345, updatedAt=2025-10-28T00:58:01.684394, version=0)
+response: AccountResponse(id=2, accountNumber=ACC584281682121941, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.684345, updatedAt=2025-10-28T00:58:01.684394)
+2025-10-28T00:58:01.685+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.685+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=2, accountNumber=ACC584281682121941, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+2025-10-28T00:58:01.686+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.686+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=jane.will@example.com, phoneNumber (truncated)...]
+2025-10-28T00:58:01.687+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.688+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.690+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.691+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=3, user=User(id=6, username='testuser2', email='test2@example.com', firstName='Jane', lastName='Will', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281689519455, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.690959, updatedAt=2025-10-28T00:58:01.690970, version=0)
+response: AccountResponse(id=3, accountNumber=ACC584281689519455, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.690959, updatedAt=2025-10-28T00:58:01.690970)
+2025-10-28T00:58:01.692+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.692+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=3, accountNumber=ACC584281689519455, accountHolderName=Jane Will, email=jane.will (truncated)...]
+2025-10-28T00:58:01.702+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:01.708+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC584281682121941, toAccountNumber=ACC584281689519455, amount=50. (truncated)...]
+2025-10-28T00:58:01.716+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:01.718+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:01.723+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.724+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{fromAccount=AccountResponse(id=2, accountNumber=ACC584281682121941, accountHolderName=Alex Mac, ema (truncated)...]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when deposit request has invalid account number format" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.031">
+    <system-out><![CDATA[2025-10-28T00:58:01.739+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#deposit(String, DepositRequest)
+2025-10-28T00:58:01.744+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [DepositRequest(accountNumber=INVALID, amount=50.00, description=null)]
+2025-10-28T00:58:01.759+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.deposit(java.lang.String,com.example.banking.dto.DepositRequest): [Field error in object 'depositRequest' on field 'accountNumber': rejected value [INVALID]; codes [Size.depositRequest.accountNumber,Size.accountNumber,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [depositRequest.accountNumber,accountNumber]; arguments []; default message [accountNumber],20,10]; default message [Account number must be between 10 and 20 characters]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when transferring amount is zero" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.045">
+    <system-out><![CDATA[2025-10-28T00:58:01.771+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.771+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:01.774+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.776+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.778+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.781+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=4, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281777521105, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.780940, updatedAt=2025-10-28T00:58:01.781106, version=0)
+response: AccountResponse(id=4, accountNumber=ACC584281777521105, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.780940, updatedAt=2025-10-28T00:58:01.781106)
+2025-10-28T00:58:01.783+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.783+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=4, accountNumber=ACC584281777521105, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+2025-10-28T00:58:01.784+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.785+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=jane.will@example.com, phoneNumber (truncated)...]
+2025-10-28T00:58:01.788+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.789+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.791+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.793+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=5, user=User(id=6, username='testuser2', email='test2@example.com', firstName='Jane', lastName='Will', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281790221414, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.792757, updatedAt=2025-10-28T00:58:01.792879, version=0)
+response: AccountResponse(id=5, accountNumber=ACC584281790221414, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.792757, updatedAt=2025-10-28T00:58:01.792879)
+2025-10-28T00:58:01.795+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.795+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=5, accountNumber=ACC584281790221414, accountHolderName=Jane Will, email=jane.will (truncated)...]
+2025-10-28T00:58:01.797+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:01.799+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC584281777521105, toAccountNumber=ACC584281790221414, amount=0.0 (truncated)...]
+2025-10-28T00:58:01.803+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, com.example.banking.dto.AccountResponse>> com.example.banking.controller.AccountController.transfer(com.example.banking.dto.TransferRequest): [Field error in object 'transferRequest' on field 'amount': rejected value [0.00]; codes [DecimalMin.transferRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Transfer amount must be greater than 0]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 404 when withdrawing from non-existent account" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.042">
+    <system-out><![CDATA[2025-10-28T00:58:01.822+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:01.828+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC9999999999999999, amount=50.00, description=null)]
+2025-10-28T00:58:01.838+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:01.847+08:00 DEBUG 94789 --- [           main] .w.s.m.a.ResponseStatusExceptionResolver : Resolved [com.example.banking.exception.AccountNotFoundException: Account with number 'ACC9999999999999999' not found]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when withdrawing amount is zero" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.023">
+    <system-out><![CDATA[2025-10-28T00:58:01.857+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.858+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:01.861+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.864+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.866+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.868+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=6, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281865411984, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.868093, updatedAt=2025-10-28T00:58:01.868151, version=0)
+response: AccountResponse(id=6, accountNumber=ACC584281865411984, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.868093, updatedAt=2025-10-28T00:58:01.868151)
+2025-10-28T00:58:01.870+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.871+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=6, accountNumber=ACC584281865411984, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+2025-10-28T00:58:01.872+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:01.873+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC584281865411984, amount=0, description=null)]
+2025-10-28T00:58:01.876+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.withdraw(java.lang.String,com.example.banking.dto.WithdrawRequest): [Field error in object 'withdrawRequest' on field 'amount': rejected value [0]; codes [DecimalMin.withdrawRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Withdraw amount must be greater than 0]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 404 when account not found" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.008">
+    <system-out><![CDATA[2025-10-28T00:58:01.879+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#getAccount(String)
+2025-10-28T00:58:01.881+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:01.884+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.884+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Nothing to write: null body
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when account holder name is blank" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.005">
+    <system-out><![CDATA[2025-10-28T00:58:01.888+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.888+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=, userId=5, email=alex.mac@example.com, phoneNumber=null, ini (truncated)...]
+2025-10-28T00:58:01.890+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.createAccount(com.example.banking.dto.CreateAccountRequest) with 2 errors: [Field error in object 'createAccountRequest' on field 'accountHolderName': rejected value []; codes [NotBlank.createAccountRequest.accountHolderName,NotBlank.accountHolderName,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [createAccountRequest.accountHolderName,accountHolderName]; arguments []; default message [accountHolderName]]; default message [Account holder name is required]] [Field error in object 'createAccountRequest' on field 'accountHolderName': rejected value []; codes [Size.createAccountRequest.accountHolderName,Size.accountHolderName,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [createAccountRequest.accountHolderName,accountHolderName]; arguments []; default message [accountHolderName],100,2]; default message [Account holder name must be between 2 and 100 characters]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when account number in deposit path does not match request body" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.033">
+    <system-out><![CDATA[2025-10-28T00:58:01.892+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.894+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:01.906+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.909+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.913+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.914+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=7, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281911389387, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.914274, updatedAt=2025-10-28T00:58:01.914287, version=0)
+response: AccountResponse(id=7, accountNumber=ACC584281911389387, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.914274, updatedAt=2025-10-28T00:58:01.914287)
+2025-10-28T00:58:01.915+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.915+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=7, accountNumber=ACC584281911389387, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+2025-10-28T00:58:01.918+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#deposit(String, DepositRequest)
+2025-10-28T00:58:01.919+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [DepositRequest(accountNumber=ACC9999999999999999, amount=50.00, description=null)]
+2025-10-28T00:58:01.921+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.921+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Nothing to write: null body
+]]></system-out>
+  </testcase>
+  <testcase name="should return 404 when depositing into non-existent account" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.011">
+    <system-out><![CDATA[2025-10-28T00:58:01.928+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#deposit(String, DepositRequest)
+2025-10-28T00:58:01.929+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [DepositRequest(accountNumber=ACC9999999999999999, amount=50.00, description=null)]
+2025-10-28T00:58:01.931+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:01.934+08:00 DEBUG 94789 --- [           main] .w.s.m.a.ResponseStatusExceptionResolver : Resolved [com.example.banking.exception.AccountNotFoundException: Account with number 'ACC9999999999999999' not found]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when email is invalid" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.005">
+    <system-out><![CDATA[2025-10-28T00:58:01.938+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.940+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=invalid-email, phoneNumber=null, in (truncated)...]
+2025-10-28T00:58:01.940+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.createAccount(com.example.banking.dto.CreateAccountRequest): [Field error in object 'createAccountRequest' on field 'email': rejected value [invalid-email]; codes [Email.createAccountRequest.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [createAccountRequest.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@4b5fc36d,.*]; default message [Email should be valid]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when withdrawing amount is negative" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.017">
+    <system-out><![CDATA[2025-10-28T00:58:01.944+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.944+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:01.947+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.949+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.951+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.952+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=8, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281950301532, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.952780, updatedAt=2025-10-28T00:58:01.952793, version=0)
+response: AccountResponse(id=8, accountNumber=ACC584281950301532, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.952780, updatedAt=2025-10-28T00:58:01.952793)
+2025-10-28T00:58:01.953+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.954+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=8, accountNumber=ACC584281950301532, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+2025-10-28T00:58:01.955+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:01.956+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC584281950301532, amount=-50.00, description=null)]
+2025-10-28T00:58:01.956+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.withdraw(java.lang.String,com.example.banking.dto.WithdrawRequest): [Field error in object 'withdrawRequest' on field 'amount': rejected value [-50.00]; codes [DecimalMin.withdrawRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Withdraw amount must be greater than 0]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should retrieve account balance" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.039">
+    <system-out><![CDATA[2025-10-28T00:58:01.971+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:01.972+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:01.974+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.976+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:01.978+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:01.980+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=9, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584281977996371, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.0, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.980092, updatedAt=2025-10-28T00:58:01.980115, version=0)
+response: AccountResponse(id=9, accountNumber=ACC584281977996371, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.0, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:01.980092, updatedAt=2025-10-28T00:58:01.980115)
+2025-10-28T00:58:01.982+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.982+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=9, accountNumber=ACC584281977996371, accountHolderName=Alex Mac, email=alex.mac@e (truncated)...]
+2025-10-28T00:58:01.984+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#getAccountBalance(String)
+2025-10-28T00:58:01.986+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:01.996+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:01.996+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [100.0]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when withdraw request has invalid account number format" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.009">
+    <system-out><![CDATA[2025-10-28T00:58:02.006+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:02.008+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=INVALID, amount=50.00, description=null)]
+2025-10-28T00:58:02.009+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.withdraw(java.lang.String,com.example.banking.dto.WithdrawRequest): [Field error in object 'withdrawRequest' on field 'accountNumber': rejected value [INVALID]; codes [Size.withdrawRequest.accountNumber,Size.accountNumber,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.accountNumber,accountNumber]; arguments []; default message [accountNumber],20,10]; default message [Account number must be between 10 and 20 characters]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should create account successfully via REST API" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.022">
+    <system-out><![CDATA[2025-10-28T00:58:02.015+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.016+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=test@example.com, phoneNumber=+1234 (truncated)...]
+2025-10-28T00:58:02.019+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.019+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.023+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.026+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=10, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282021280802, accountHolderName=Alex Mac, email=test@example.com, phoneNumber=+1234567890, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.025828, updatedAt=2025-10-28T00:58:02.025916, version=0)
+response: AccountResponse(id=10, accountNumber=ACC584282021280802, accountHolderName=Alex Mac, email=test@example.com, phoneNumber=+1234567890, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.025828, updatedAt=2025-10-28T00:58:02.025916)
+2025-10-28T00:58:02.027+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.027+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=10, accountNumber=ACC584282021280802, accountHolderName=Alex Mac, email=test@exam (truncated)...]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when account number in withdraw path does not match request body" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.026">
+    <system-out><![CDATA[2025-10-28T00:58:02.038+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.039+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.044+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.046+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.048+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.050+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=11, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282047658487, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.050519, updatedAt=2025-10-28T00:58:02.050531, version=0)
+response: AccountResponse(id=11, accountNumber=ACC584282047658487, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.050519, updatedAt=2025-10-28T00:58:02.050531)
+2025-10-28T00:58:02.052+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.052+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=11, accountNumber=ACC584282047658487, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.054+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:02.054+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC9999999999999999, amount=50.00, description=null)]
+2025-10-28T00:58:02.055+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.055+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Nothing to write: null body
+]]></system-out>
+  </testcase>
+  <testcase name="should return 404 when account balance not found" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.01">
+    <system-out><![CDATA[2025-10-28T00:58:02.064+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#getAccountBalance(String)
+2025-10-28T00:58:02.067+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:02.070+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.070+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Nothing to write: null body
+]]></system-out>
+  </testcase>
+  <testcase name="should return 404 when transferring from non-existent account" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.015">
+    <system-out><![CDATA[2025-10-28T00:58:02.074+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:02.074+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC1234567890123456, toAccountNumber=ACC1234567890123457, amount=5 (truncated)...]
+2025-10-28T00:58:02.079+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:02.083+08:00 DEBUG 94789 --- [           main] .w.s.m.a.ResponseStatusExceptionResolver : Resolved [com.example.banking.exception.AccountNotFoundException: Account with number 'ACC1234567890123456' not found]
+]]></system-out>
+  </testcase>
+  <testcase name="should deposit successfully via REST API" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.028">
+    <system-out><![CDATA[2025-10-28T00:58:02.090+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.090+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.092+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.094+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.095+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.098+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=12, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282094384520, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.097054, updatedAt=2025-10-28T00:58:02.097353, version=0)
+response: AccountResponse(id=12, accountNumber=ACC584282094384520, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.097054, updatedAt=2025-10-28T00:58:02.097353)
+2025-10-28T00:58:02.102+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.102+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=12, accountNumber=ACC584282094384520, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.104+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#deposit(String, DepositRequest)
+2025-10-28T00:58:02.105+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [DepositRequest(accountNumber=ACC584282094384520, amount=50.00, description=Salary deposit)]
+2025-10-28T00:58:02.109+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:02.111+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.111+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=12, accountNumber=ACC584282094384520, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when withdraw amount has too many integer digits" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.03">
+    <system-out><![CDATA[2025-10-28T00:58:02.123+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.124+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.127+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.130+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.134+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.136+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=13, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282132730332, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.135351, updatedAt=2025-10-28T00:58:02.135518, version=0)
+response: AccountResponse(id=13, accountNumber=ACC584282132730332, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.135351, updatedAt=2025-10-28T00:58:02.135518)
+2025-10-28T00:58:02.139+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.139+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=13, accountNumber=ACC584282132730332, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.142+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:02.144+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC584282132730332, amount=1000000000000000000.00, description=null)]
+2025-10-28T00:58:02.145+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.withdraw(java.lang.String,com.example.banking.dto.WithdrawRequest): [Field error in object 'withdrawRequest' on field 'amount': rejected value [1000000000000000000.00]; codes [Digits.withdrawRequest.amount,Digits.amount,Digits.java.math.BigDecimal,Digits]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.amount,amount]; arguments []; default message [amount],2,17]; default message [Withdraw amount must have at most 17 integer digits and 2 fractional digits]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when transferring amount is negative" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.037">
+    <system-out><![CDATA[2025-10-28T00:58:02.155+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.155+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.157+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.159+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.161+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.164+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=14, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282160203813, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.163197, updatedAt=2025-10-28T00:58:02.163210, version=0)
+response: AccountResponse(id=14, accountNumber=ACC584282160203813, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.163197, updatedAt=2025-10-28T00:58:02.163210)
+2025-10-28T00:58:02.167+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.167+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=14, accountNumber=ACC584282160203813, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.170+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.171+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=jane.will@example.com, phoneNumber (truncated)...]
+2025-10-28T00:58:02.175+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.176+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.177+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.179+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=15, user=User(id=6, username='testuser2', email='test2@example.com', firstName='Jane', lastName='Will', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282176563262, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.179450, updatedAt=2025-10-28T00:58:02.179466, version=0)
+response: AccountResponse(id=15, accountNumber=ACC584282176563262, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.179450, updatedAt=2025-10-28T00:58:02.179466)
+2025-10-28T00:58:02.180+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.180+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=15, accountNumber=ACC584282176563262, accountHolderName=Jane Will, email=jane.wil (truncated)...]
+2025-10-28T00:58:02.182+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:02.183+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC584282160203813, toAccountNumber=ACC584282176563262, amount=-50 (truncated)...]
+2025-10-28T00:58:02.184+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, com.example.banking.dto.AccountResponse>> com.example.banking.controller.AccountController.transfer(com.example.banking.dto.TransferRequest): [Field error in object 'transferRequest' on field 'amount': rejected value [-50.00]; codes [DecimalMin.transferRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Transfer amount must be greater than 0]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when withdraw amount has too many decimal places" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.019">
+    <system-out><![CDATA[2025-10-28T00:58:02.191+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.192+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.194+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.195+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.197+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.198+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=16, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282196444045, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.198301, updatedAt=2025-10-28T00:58:02.198323, version=0)
+response: AccountResponse(id=16, accountNumber=ACC584282196444045, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.198301, updatedAt=2025-10-28T00:58:02.198323)
+2025-10-28T00:58:02.201+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.201+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=16, accountNumber=ACC584282196444045, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.203+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:02.204+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC584282196444045, amount=50.001, description=null)]
+2025-10-28T00:58:02.205+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.withdraw(java.lang.String,com.example.banking.dto.WithdrawRequest): [Field error in object 'withdrawRequest' on field 'amount': rejected value [50.001]; codes [Digits.withdrawRequest.amount,Digits.amount,Digits.java.math.BigDecimal,Digits]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.amount,amount]; arguments []; default message [amount],2,17]; default message [Withdraw amount must have at most 17 integer digits and 2 fractional digits]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when transferring amount has too many integer digits" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.038">
+    <system-out><![CDATA[2025-10-28T00:58:02.211+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.212+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.214+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.219+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.223+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.224+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=17, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282221720261, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.224162, updatedAt=2025-10-28T00:58:02.224170, version=0)
+response: AccountResponse(id=17, accountNumber=ACC584282221720261, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.224162, updatedAt=2025-10-28T00:58:02.224170)
+2025-10-28T00:58:02.226+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.226+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=17, accountNumber=ACC584282221720261, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.227+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.228+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=jane.will@example.com, phoneNumber (truncated)...]
+2025-10-28T00:58:02.229+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.231+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.232+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.237+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=18, user=User(id=6, username='testuser2', email='test2@example.com', firstName='Jane', lastName='Will', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282231153159, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.236465, updatedAt=2025-10-28T00:58:02.236505, version=0)
+response: AccountResponse(id=18, accountNumber=ACC584282231153159, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.236465, updatedAt=2025-10-28T00:58:02.236505)
+2025-10-28T00:58:02.238+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.238+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=18, accountNumber=ACC584282231153159, accountHolderName=Jane Will, email=jane.wil (truncated)...]
+2025-10-28T00:58:02.240+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:02.241+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC584282221720261, toAccountNumber=ACC584282231153159, amount=100 (truncated)...]
+2025-10-28T00:58:02.242+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, com.example.banking.dto.AccountResponse>> com.example.banking.controller.AccountController.transfer(com.example.banking.dto.TransferRequest): [Field error in object 'transferRequest' on field 'amount': rejected value [1000000000000000000.00]; codes [Digits.transferRequest.amount,Digits.amount,Digits.java.math.BigDecimal,Digits]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.amount,amount]; arguments []; default message [amount],2,17]; default message [Transfer amount must have at most 17 integer digits and 2 fractional digits]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when withdraw amount is too large" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.025">
+    <system-out><![CDATA[2025-10-28T00:58:02.246+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.247+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.250+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.251+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.257+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.263+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=19, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282255701231, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.262208, updatedAt=2025-10-28T00:58:02.262227, version=0)
+response: AccountResponse(id=19, accountNumber=ACC584282255701231, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.262208, updatedAt=2025-10-28T00:58:02.262227)
+2025-10-28T00:58:02.266+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.266+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=19, accountNumber=ACC584282255701231, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.267+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:02.268+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC584282255701231, amount=1000000000000000000.00, description=null)]
+2025-10-28T00:58:02.268+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.withdraw(java.lang.String,com.example.banking.dto.WithdrawRequest): [Field error in object 'withdrawRequest' on field 'amount': rejected value [1000000000000000000.00]; codes [Digits.withdrawRequest.amount,Digits.amount,Digits.java.math.BigDecimal,Digits]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.amount,amount]; arguments []; default message [amount],2,17]; default message [Withdraw amount must have at most 17 integer digits and 2 fractional digits]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when withdraw amount is too small" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.023">
+    <system-out><![CDATA[2025-10-28T00:58:02.272+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.273+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.276+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.277+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.280+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.286+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=20, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282279919062, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.285833, updatedAt=2025-10-28T00:58:02.286209, version=0)
+response: AccountResponse(id=20, accountNumber=ACC584282279919062, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.285833, updatedAt=2025-10-28T00:58:02.286209)
+2025-10-28T00:58:02.287+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.288+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=20, accountNumber=ACC584282279919062, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.290+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#withdraw(String, WithdrawRequest)
+2025-10-28T00:58:02.290+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [WithdrawRequest(accountNumber=ACC584282279919062, amount=0.001, description=null)]
+2025-10-28T00:58:02.292+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.withdraw(java.lang.String,com.example.banking.dto.WithdrawRequest) with 2 errors: [Field error in object 'withdrawRequest' on field 'amount': rejected value [0.001]; codes [DecimalMin.withdrawRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Withdraw amount must be greater than 0]] [Field error in object 'withdrawRequest' on field 'amount': rejected value [0.001]; codes [Digits.withdrawRequest.amount,Digits.amount,Digits.java.math.BigDecimal,Digits]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [withdrawRequest.amount,amount]; arguments []; default message [amount],2,17]; default message [Withdraw amount must have at most 17 integer digits and 2 fractional digits]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should search accounts by name" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.077">
+    <system-out><![CDATA[2025-10-28T00:58:02.297+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.298+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.305+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.309+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.311+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.314+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=21, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282310217707, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.314291, updatedAt=2025-10-28T00:58:02.314300, version=0)
+response: AccountResponse(id=21, accountNumber=ACC584282310217707, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.314291, updatedAt=2025-10-28T00:58:02.314300)
+2025-10-28T00:58:02.317+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.317+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=21, accountNumber=ACC584282310217707, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.319+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#searchAccounts(String)
+2025-10-28T00:58:02.334+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_holder_name like ? escape ''
+2025-10-28T00:58:02.341+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.342+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[AccountSummaryResponse(accountNumber=ACC584282310217707, accountHolderName=Alex Mac, balance=150.00 (truncated)...]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when deposit amount is negative" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.035">
+    <system-out><![CDATA[2025-10-28T00:58:02.378+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.381+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.384+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.386+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.392+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.399+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=22, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282388512105, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.397679, updatedAt=2025-10-28T00:58:02.397706, version=0)
+response: AccountResponse(id=22, accountNumber=ACC584282388512105, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.397679, updatedAt=2025-10-28T00:58:02.397706)
+2025-10-28T00:58:02.402+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.402+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=22, accountNumber=ACC584282388512105, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.403+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#deposit(String, DepositRequest)
+2025-10-28T00:58:02.404+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [DepositRequest(accountNumber=ACC584282388512105, amount=-50.00, description=null)]
+2025-10-28T00:58:02.407+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.deposit(java.lang.String,com.example.banking.dto.DepositRequest): [Field error in object 'depositRequest' on field 'amount': rejected value [-50.00]; codes [DecimalMin.depositRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [depositRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Deposit amount must be greater than 0]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when transferring amount is greater than balance" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.037">
+    <system-out><![CDATA[2025-10-28T00:58:02.411+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.412+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.414+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.416+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.418+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.419+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=23, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282417431904, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.419486, updatedAt=2025-10-28T00:58:02.419507, version=0)
+response: AccountResponse(id=23, accountNumber=ACC584282417431904, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.419486, updatedAt=2025-10-28T00:58:02.419507)
+2025-10-28T00:58:02.421+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.421+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=23, accountNumber=ACC584282417431904, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.422+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.422+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=jane.will@example.com, phoneNumber (truncated)...]
+2025-10-28T00:58:02.425+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.427+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.430+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.431+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=24, user=User(id=6, username='testuser2', email='test2@example.com', firstName='Jane', lastName='Will', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282427897315, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.431375, updatedAt=2025-10-28T00:58:02.431383, version=0)
+response: AccountResponse(id=24, accountNumber=ACC584282427897315, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.431375, updatedAt=2025-10-28T00:58:02.431383)
+2025-10-28T00:58:02.432+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.432+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=24, accountNumber=ACC584282427897315, accountHolderName=Jane Will, email=jane.wil (truncated)...]
+2025-10-28T00:58:02.433+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:02.434+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC584282417431904, toAccountNumber=ACC584282427897315, amount=150 (truncated)...]
+2025-10-28T00:58:02.436+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:02.440+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:02.443+08:00 DEBUG 94789 --- [           main] .w.s.m.a.ResponseStatusExceptionResolver : Resolved [com.example.banking.exception.InsufficientFundsException: Insufficient funds in account ACC584282417431904]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when transferring amount has too many decimal places" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.029">
+    <system-out><![CDATA[2025-10-28T00:58:02.449+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.450+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.453+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.454+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.456+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.458+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=25, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282455796133, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.457852, updatedAt=2025-10-28T00:58:02.457870, version=0)
+response: AccountResponse(id=25, accountNumber=ACC584282455796133, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.457852, updatedAt=2025-10-28T00:58:02.457870)
+2025-10-28T00:58:02.459+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.460+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=25, accountNumber=ACC584282455796133, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.461+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.462+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=jane.will@example.com, phoneNumber (truncated)...]
+2025-10-28T00:58:02.463+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.464+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.466+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.466+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=26, user=User(id=6, username='testuser2', email='test2@example.com', firstName='Jane', lastName='Will', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282465223973, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.466761, updatedAt=2025-10-28T00:58:02.466769, version=0)
+response: AccountResponse(id=26, accountNumber=ACC584282465223973, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.466761, updatedAt=2025-10-28T00:58:02.466769)
+2025-10-28T00:58:02.468+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.468+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=26, accountNumber=ACC584282465223973, accountHolderName=Jane Will, email=jane.wil (truncated)...]
+2025-10-28T00:58:02.471+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:02.472+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC584282455796133, toAccountNumber=ACC584282465223973, amount=50. (truncated)...]
+2025-10-28T00:58:02.473+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, com.example.banking.dto.AccountResponse>> com.example.banking.controller.AccountController.transfer(com.example.banking.dto.TransferRequest): [Field error in object 'transferRequest' on field 'amount': rejected value [50.001]; codes [Digits.transferRequest.amount,Digits.amount,Digits.java.math.BigDecimal,Digits]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.amount,amount]; arguments []; default message [amount],2,17]; default message [Transfer amount must have at most 17 integer digits and 2 fractional digits]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should retrieve all accounts summary" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.043">
+    <system-out><![CDATA[2025-10-28T00:58:02.478+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.480+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.484+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.485+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.487+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.489+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=27, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282486931872, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.489459, updatedAt=2025-10-28T00:58:02.489470, version=0)
+response: AccountResponse(id=27, accountNumber=ACC584282486931872, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.489459, updatedAt=2025-10-28T00:58:02.489470)
+2025-10-28T00:58:02.491+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.492+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=27, accountNumber=ACC584282486931872, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.492+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.493+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=jane.will@example.com, phoneNumber (truncated)...]
+2025-10-28T00:58:02.495+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.497+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.500+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.501+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=28, user=User(id=6, username='testuser2', email='test2@example.com', firstName='Jane', lastName='Will', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282499180673, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=200.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.501577, updatedAt=2025-10-28T00:58:02.501586, version=0)
+response: AccountResponse(id=28, accountNumber=ACC584282499180673, accountHolderName=Jane Will, email=jane.will@example.com, phoneNumber=null, balance=200.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.501577, updatedAt=2025-10-28T00:58:02.501586)
+2025-10-28T00:58:02.504+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.505+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=28, accountNumber=ACC584282499180673, accountHolderName=Jane Will, email=jane.wil (truncated)...]
+2025-10-28T00:58:02.505+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#getAllAccounts(AccountStatus)
+2025-10-28T00:58:02.511+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0
+2025-10-28T00:58:02.516+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.516+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[AccountSummaryResponse(accountNumber=ACC584282486931872, accountHolderName=Alex Mac, balance=150.00 (truncated)...]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when deposit amount has too many decimal places" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.024">
+    <system-out><![CDATA[2025-10-28T00:58:02.522+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.523+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.525+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.526+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.529+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.530+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=29, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282527447627, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.530298, updatedAt=2025-10-28T00:58:02.530308, version=0)
+response: AccountResponse(id=29, accountNumber=ACC584282527447627, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.530298, updatedAt=2025-10-28T00:58:02.530308)
+2025-10-28T00:58:02.534+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.534+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=29, accountNumber=ACC584282527447627, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.537+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#deposit(String, DepositRequest)
+2025-10-28T00:58:02.539+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [DepositRequest(accountNumber=ACC584282527447627, amount=50.001, description=null)]
+2025-10-28T00:58:02.539+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.deposit(java.lang.String,com.example.banking.dto.DepositRequest): [Field error in object 'depositRequest' on field 'amount': rejected value [50.001]; codes [Digits.depositRequest.amount,Digits.amount,Digits.java.math.BigDecimal,Digits]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [depositRequest.amount,amount]; arguments []; default message [amount],2,17]; default message [Deposit amount must have at most 17 integer digits and 2 fractional digits]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when deposit amount is zero" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.024">
+    <system-out><![CDATA[2025-10-28T00:58:02.547+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.548+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.549+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.550+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.553+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.558+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=30, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282551238810, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.556700, updatedAt=2025-10-28T00:58:02.556712, version=0)
+response: AccountResponse(id=30, accountNumber=ACC584282551238810, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.556700, updatedAt=2025-10-28T00:58:02.556712)
+2025-10-28T00:58:02.561+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.561+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=30, accountNumber=ACC584282551238810, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.564+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#deposit(String, DepositRequest)
+2025-10-28T00:58:02.564+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [DepositRequest(accountNumber=ACC584282551238810, amount=0, description=null)]
+2025-10-28T00:58:02.566+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.deposit(java.lang.String,com.example.banking.dto.DepositRequest): [Field error in object 'depositRequest' on field 'amount': rejected value [0]; codes [DecimalMin.depositRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [depositRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Deposit amount must be greater than 0]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 404 when transferring to non-existent account" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.024">
+    <system-out><![CDATA[2025-10-28T00:58:02.572+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.572+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.574+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.575+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.579+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.580+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=31, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282577667293, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.580543, updatedAt=2025-10-28T00:58:02.580552, version=0)
+response: AccountResponse(id=31, accountNumber=ACC584282577667293, accountHolderName=Alex Mac, email=alex.mac@example.com, phoneNumber=null, balance=100.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.580543, updatedAt=2025-10-28T00:58:02.580552)
+2025-10-28T00:58:02.581+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.581+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=31, accountNumber=ACC584282577667293, accountHolderName=Alex Mac, email=alex.mac@ (truncated)...]
+2025-10-28T00:58:02.584+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#transfer(TransferRequest)
+2025-10-28T00:58:02.585+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [TransferRequest(fromAccountNumber=ACC584282577667293, toAccountNumber=ACC1234567890123457, amount=50 (truncated)...]
+2025-10-28T00:58:02.588+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:02.591+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_holder_name,
+        a1_0.account_number,
+        a1_0.account_type,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.email,
+        a1_0.phone_number,
+        a1_0.status,
+        a1_0.updated_at,
+        a1_0.user_id,
+        a1_0.version 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2025-10-28T00:58:02.592+08:00 DEBUG 94789 --- [           main] .w.s.m.a.ResponseStatusExceptionResolver : Resolved [com.example.banking.exception.AccountNotFoundException: Account with number 'ACC1234567890123457' not found]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when initial deposit is negative" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.006">
+    <system-out><![CDATA[2025-10-28T00:58:02.597+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.598+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.599+08:00  WARN 94789 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.example.banking.dto.AccountResponse> com.example.banking.controller.AccountController.createAccount(com.example.banking.dto.CreateAccountRequest): [Field error in object 'createAccountRequest' on field 'initialDeposit': rejected value [-50.00]; codes [DecimalMin.createAccountRequest.initialDeposit,DecimalMin.initialDeposit,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [createAccountRequest.initialDeposit,initialDeposit]; arguments []; default message [initialDeposit],true,0.01]; default message [Initial deposit must be greater than 0]] ]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when initial deposit is below minimum" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.014">
+    <system-out><![CDATA[2025-10-28T00:58:02.603+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.604+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=alex.mac@example.com, phoneNumber=n (truncated)...]
+2025-10-28T00:58:02.607+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.609+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.614+08:00 DEBUG 94789 --- [           main] .w.s.m.a.ResponseStatusExceptionResolver : Resolved [com.example.banking.exception.InsufficientInitialDepositException: Initial deposit of 50.00 is below minimum required amount of 100.0 for SAVINGS account]
+]]></system-out>
+  </testcase>
+  <testcase name="should return 400 when email already exists" classname="com.example.banking.controller.AccountControllerIntegrationTest" time="0.022">
+    <system-out><![CDATA[2025-10-28T00:58:02.618+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.619+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Alex Mac, userId=5, email=test@example.com, phoneNumber=+1234 (truncated)...]
+2025-10-28T00:58:02.622+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.622+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone_number,
+        u1_0.role,
+        u1_0.status,
+        u1_0.updated_at,
+        u1_0.username,
+        u1_0.version 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-28T00:58:02.624+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.625+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        accounts
+        (account_holder_name, account_number, account_type, balance, created_at, email, phone_number, status, updated_at, user_id, version, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+account: Account(id=32, user=User(id=5, username='testuser', email='test@example.com', firstName='Alex', lastName='Mac', role=CUSTOMER, status=ACTIVE), accountNumber=ACC584282623727334, accountHolderName=Alex Mac, email=test@example.com, phoneNumber=+1234567890, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.624980, updatedAt=2025-10-28T00:58:02.624995, version=0)
+response: AccountResponse(id=32, accountNumber=ACC584282623727334, accountHolderName=Alex Mac, email=test@example.com, phoneNumber=+1234567890, balance=150.00, accountType=SAVINGS, status=ACTIVE, createdAt=2025-10-28T00:58:02.624980, updatedAt=2025-10-28T00:58:02.624995)
+2025-10-28T00:58:02.627+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-10-28T00:58:02.627+08:00 DEBUG 94789 --- [           main] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [AccountResponse(id=32, accountNumber=ACC584282623727334, accountHolderName=Alex Mac, email=test@exam (truncated)...]
+2025-10-28T00:58:02.629+08:00 DEBUG 94789 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.banking.controller.AccountController#createAccount(CreateAccountRequest)
+2025-10-28T00:58:02.630+08:00 DEBUG 94789 --- [           main] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json" to [CreateAccountRequest(accountHolderName=Jane Will, userId=6, email=test@example.com, phoneNumber=+123 (truncated)...]
+2025-10-28T00:58:02.633+08:00 DEBUG 94789 --- [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        accounts a1_0 
+    where
+        a1_0.email=? 
+    fetch
+        first ? rows only
+2025-10-28T00:58:02.634+08:00 DEBUG 94789 --- [           main] .w.s.m.a.ResponseStatusExceptionResolver : Resolved [com.example.banking.exception.AccountAlreadyExistsException: Account with email 'test@example.com' already exists]
+]]></system-out>
+  </testcase>
+</testsuite>
